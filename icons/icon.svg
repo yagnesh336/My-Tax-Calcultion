@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ed287e"/>
+      <stop offset="52%" stop-color="#9b5ca6"/>
+      <stop offset="100%" stop-color="#55b7ab"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0f2544" stop-opacity="0.14"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0f2544" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <!-- Rounded squircle base -->
+  <rect x="0" y="0" width="512" height="512" rx="116" ry="116" fill="url(#bg)"/>
+  <rect x="0" y="0" width="512" height="512" rx="116" ry="116" fill="url(#sheen)"/>
+  <!-- Subtle inner border -->
+  <rect x="18" y="18" width="476" height="476" rx="100" ry="100" fill="none" stroke="#ffffff" stroke-opacity="0.26" stroke-width="4"/>
+  <!-- Top-right rupee badge -->
+  <circle cx="410" cy="108" r="46" fill="#0f2544" fill-opacity="0.24"/>
+  <circle cx="410" cy="108" r="44" fill="none" stroke="#ffffff" stroke-opacity="0.38" stroke-width="3"/>
+  <text x="410" y="128" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="800" fill="#ffffff">&#8377;</text>
+  <!-- Main TC monogram -->
+  <text x="248" y="334" text-anchor="middle" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="220" font-weight="900" letter-spacing="-8" fill="#ffffff" filter="url(#shadow)">TC</text>
+  <!-- Subtle bottom bar accent -->
+  <rect x="116" y="388" width="280" height="42" rx="21" fill="#0f2544" fill-opacity="0.26"/>
+  <text x="256" y="418" text-anchor="middle" font-family="Segoe UI, Roboto, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="4" fill="#ffffff">TAX CALC</text>
+</svg>

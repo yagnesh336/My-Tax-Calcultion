@@ -1329,8 +1329,16 @@ table.fin-table tr.row-highlight td {
 /* Hide extra controls when printing */
 @media print {
   .hdr-subbar, .disclaimer-bar, .toast, .modal-backdrop, .sw-sidebar, .sw-step-nav, .dash-hero, .dash-grid, .dash-kpi-row, .dash-quick-bar, .head-launcher { display: none !important; }
-  .app-shell { display: block !important; }
+  /* [CHANGED] Hide the whole app screen. Earlier it stayed as a block with
+     min-height ~100vh, which created a blank first page and pushed the
+     report to start lower down / on page 2. */
+  .app-shell { display: none !important; min-height: 0 !important; height: 0 !important; }
   .sw-main { padding: 0 !important; }
+  /* [CHANGED] White page background + remove leftover height / scroll lock so the report starts at the top of page 1 */
+  html, body { background: #ffffff !important; height: auto !important; min-height: 0 !important; margin: 0 !important; padding: 0 !important; overflow: visible !important; }
+  #print-report { margin: 0 !important; padding: 0 !important; position: static !important; }
+  /* [CHANGED] Keep coloured table shading when saving as PDF */
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
 
 /* =====================================================================
